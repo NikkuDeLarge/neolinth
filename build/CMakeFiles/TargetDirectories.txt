@@ -1,0 +1,3 @@
+/home/neonikku/projects/neolinth/build/CMakeFiles/neolinth.dir
+/home/neonikku/projects/neolinth/build/CMakeFiles/edit_cache.dir
+/home/neonikku/projects/neolinth/build/CMakeFiles/rebuild_cache.dir
