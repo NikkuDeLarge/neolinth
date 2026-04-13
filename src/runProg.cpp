@@ -3,8 +3,25 @@
 #include <iostream>
 #include <thread>
 #include <runProg.hpp>
+#include "https.hpp"
+#include <fstream>
 
 namespace asio = boost::asio;
+
+std::string get_first_line(const std::string& input) {
+    size_t pos = input.find('\n');
+
+    if (pos == std::string::npos)
+        return input;
+
+    std::string line = input.substr(0, pos);
+
+    if (!line.empty() && line.back() == '\r') {
+        line.pop_back();
+    }
+
+    return line;
+}
 
 void grabBanner(){
 
@@ -44,16 +61,43 @@ void checkPorts(){
         AppState::context.run();
 }
 
+void discoverDirectories(){
+    std::ifstream file(AppState::wordlist_path);
+
+    if (!file.is_open()) {
+        std::cerr << "Failed to open file\n";
+        return;
+    }
+
+    std::string word;
+    std::string response;
+
+    while (std::getline(file, word)) {       
+        
+        response = get_first_line(httpsGet("/" + word, AppState::host));
+        
+        if (response == "error"){
+            continue;
+        }else if (std::stoi(response.substr(9,3)) < 400) {
+            std::cout << "Path /" << word << " exists.\n";
+        }
+        
+    }
+}
+
 void runProg(){
+
+    //checking, if ports are open
     if (AppState::checkPorts){
         checkPorts();
     }
 
+    //testing for xss vulnerabilities
     if(AppState::testXSS){
-        //testing for xss vulnerabilities
     }
 
-    if(AppState::forceDirectories){
-        //discovering directories
+    //discovering directories
+    if(AppState::discoverDirectories){        
+        discoverDirectories();
     }
 }

@@ -1,15 +1,16 @@
+#pragma once
+
 #include <iostream>
 #include <boost/asio.hpp>
 
 namespace asio = boost::asio;
 
-asio::ip::address resolveHost(const std::string& hostname) {
+inline asio::ip::address resolveHost(const std::string& hostname) {
     asio::io_context io;
 
     asio::ip::tcp::resolver resolver(io);
     boost::system::error_code ec;
 
-    // Resolve the hostname; empty string as service means "any port"
     auto results = resolver.resolve(hostname, "", ec);
 
     if (ec) {
@@ -17,11 +18,10 @@ asio::ip::address resolveHost(const std::string& hostname) {
         throw std::runtime_error("Hostname resolution failed");
     }
 
-    // Pick the first resolved IP (IPv4 or IPv6)
     return results.begin()->endpoint().address();
 }
 
-asio::ip::address resolveIP(const std::string& IP_string){
+inline asio::ip::address resolveIP(const std::string& IP_string){
     boost::system::error_code ec;
     auto address = asio::ip::make_address(IP_string,ec);
 

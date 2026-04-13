@@ -112,6 +112,9 @@ neolinth: CMakeFiles/neolinth.dir/src/main.cpp.o
 neolinth: CMakeFiles/neolinth.dir/src/runProg.cpp.o
 neolinth: CMakeFiles/neolinth.dir/build.make
 neolinth: CMakeFiles/neolinth.dir/compiler_depend.ts
+neolinth: /usr/lib/x86_64-linux-gnu/libboost_url.so.1.83.0
+neolinth: /usr/lib/x86_64-linux-gnu/libssl.so
+neolinth: /usr/lib/x86_64-linux-gnu/libcrypto.so
 neolinth: CMakeFiles/neolinth.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/neonikku/projects/neolinth/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable neolinth"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/neolinth.dir/link.txt --verbose=$(VERBOSE)

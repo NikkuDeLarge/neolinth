@@ -1336,6 +1336,7 @@ CMakeFiles/neolinth.dir/src/main.cpp.o: /home/neonikku/projects/neolinth/src/mai
 CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/runProg.cpp \
   /home/neonikku/projects/neolinth/include/appstate.hpp \
   /home/neonikku/projects/neolinth/include/runProg.hpp \
+  /home/neonikku/projects/neolinth/util/https.hpp \
   /usr/include/alloca.h \
   /usr/include/arpa/inet.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -1349,6 +1350,10 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/asm-generic/sockios.h \
   /usr/include/asm-generic/types.h \
   /usr/include/assert.h \
+  /usr/include/boost/align/align_up.hpp \
+  /usr/include/boost/align/detail/align_up.hpp \
+  /usr/include/boost/align/detail/is_alignment.hpp \
+  /usr/include/boost/align/detail/not_pointer.hpp \
   /usr/include/boost/asio.hpp \
   /usr/include/boost/asio/any_completion_executor.hpp \
   /usr/include/boost/asio/any_completion_handler.hpp \
@@ -1745,6 +1750,35 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/boost/asio/signal_set.hpp \
   /usr/include/boost/asio/signal_set_base.hpp \
   /usr/include/boost/asio/socket_base.hpp \
+  /usr/include/boost/asio/ssl.hpp \
+  /usr/include/boost/asio/ssl/context.hpp \
+  /usr/include/boost/asio/ssl/context_base.hpp \
+  /usr/include/boost/asio/ssl/detail/buffered_handshake_op.hpp \
+  /usr/include/boost/asio/ssl/detail/engine.hpp \
+  /usr/include/boost/asio/ssl/detail/handshake_op.hpp \
+  /usr/include/boost/asio/ssl/detail/impl/engine.ipp \
+  /usr/include/boost/asio/ssl/detail/impl/openssl_init.ipp \
+  /usr/include/boost/asio/ssl/detail/io.hpp \
+  /usr/include/boost/asio/ssl/detail/openssl_init.hpp \
+  /usr/include/boost/asio/ssl/detail/openssl_types.hpp \
+  /usr/include/boost/asio/ssl/detail/password_callback.hpp \
+  /usr/include/boost/asio/ssl/detail/read_op.hpp \
+  /usr/include/boost/asio/ssl/detail/shutdown_op.hpp \
+  /usr/include/boost/asio/ssl/detail/stream_core.hpp \
+  /usr/include/boost/asio/ssl/detail/verify_callback.hpp \
+  /usr/include/boost/asio/ssl/detail/write_op.hpp \
+  /usr/include/boost/asio/ssl/error.hpp \
+  /usr/include/boost/asio/ssl/host_name_verification.hpp \
+  /usr/include/boost/asio/ssl/impl/context.hpp \
+  /usr/include/boost/asio/ssl/impl/context.ipp \
+  /usr/include/boost/asio/ssl/impl/error.ipp \
+  /usr/include/boost/asio/ssl/impl/host_name_verification.ipp \
+  /usr/include/boost/asio/ssl/impl/rfc2818_verification.ipp \
+  /usr/include/boost/asio/ssl/rfc2818_verification.hpp \
+  /usr/include/boost/asio/ssl/stream.hpp \
+  /usr/include/boost/asio/ssl/stream_base.hpp \
+  /usr/include/boost/asio/ssl/verify_context.hpp \
+  /usr/include/boost/asio/ssl/verify_mode.hpp \
   /usr/include/boost/asio/static_thread_pool.hpp \
   /usr/include/boost/asio/steady_timer.hpp \
   /usr/include/boost/asio/strand.hpp \
@@ -1824,11 +1858,18 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/boost/config/user.hpp \
   /usr/include/boost/config/workaround.hpp \
   /usr/include/boost/core/addressof.hpp \
+  /usr/include/boost/core/bit.hpp \
   /usr/include/boost/core/checked_delete.hpp \
+  /usr/include/boost/core/detail/is_same.hpp \
   /usr/include/boost/core/detail/sp_thread_pause.hpp \
   /usr/include/boost/core/detail/sp_thread_sleep.hpp \
   /usr/include/boost/core/detail/sp_thread_yield.hpp \
+  /usr/include/boost/core/detail/string_view.hpp \
+  /usr/include/boost/core/empty_value.hpp \
   /usr/include/boost/core/enable_if.hpp \
+  /usr/include/boost/core/explicit_operator_bool.hpp \
+  /usr/include/boost/core/ignore_unused.hpp \
+  /usr/include/boost/core/swap.hpp \
   /usr/include/boost/core/yield_primitives.hpp \
   /usr/include/boost/cstdint.hpp \
   /usr/include/boost/current_function.hpp \
@@ -1883,6 +1924,48 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/boost/exception/exception.hpp \
   /usr/include/boost/is_placeholder.hpp \
   /usr/include/boost/limits.hpp \
+  /usr/include/boost/move/core.hpp \
+  /usr/include/boost/move/detail/addressof.hpp \
+  /usr/include/boost/move/detail/config_begin.hpp \
+  /usr/include/boost/move/detail/config_end.hpp \
+  /usr/include/boost/move/detail/meta_utils.hpp \
+  /usr/include/boost/move/detail/meta_utils_core.hpp \
+  /usr/include/boost/move/detail/type_traits.hpp \
+  /usr/include/boost/move/detail/workaround.hpp \
+  /usr/include/boost/move/traits.hpp \
+  /usr/include/boost/move/utility.hpp \
+  /usr/include/boost/move/utility_core.hpp \
+  /usr/include/boost/mp11.hpp \
+  /usr/include/boost/mp11/algorithm.hpp \
+  /usr/include/boost/mp11/bind.hpp \
+  /usr/include/boost/mp11/detail/config.hpp \
+  /usr/include/boost/mp11/detail/mp_append.hpp \
+  /usr/include/boost/mp11/detail/mp_copy_if.hpp \
+  /usr/include/boost/mp11/detail/mp_count.hpp \
+  /usr/include/boost/mp11/detail/mp_defer.hpp \
+  /usr/include/boost/mp11/detail/mp_fold.hpp \
+  /usr/include/boost/mp11/detail/mp_front.hpp \
+  /usr/include/boost/mp11/detail/mp_is_list.hpp \
+  /usr/include/boost/mp11/detail/mp_is_value_list.hpp \
+  /usr/include/boost/mp11/detail/mp_list.hpp \
+  /usr/include/boost/mp11/detail/mp_list_v.hpp \
+  /usr/include/boost/mp11/detail/mp_map_find.hpp \
+  /usr/include/boost/mp11/detail/mp_min_element.hpp \
+  /usr/include/boost/mp11/detail/mp_plus.hpp \
+  /usr/include/boost/mp11/detail/mp_remove_if.hpp \
+  /usr/include/boost/mp11/detail/mp_rename.hpp \
+  /usr/include/boost/mp11/detail/mp_value.hpp \
+  /usr/include/boost/mp11/detail/mp_void.hpp \
+  /usr/include/boost/mp11/detail/mp_with_index.hpp \
+  /usr/include/boost/mp11/function.hpp \
+  /usr/include/boost/mp11/integer_sequence.hpp \
+  /usr/include/boost/mp11/integral.hpp \
+  /usr/include/boost/mp11/list.hpp \
+  /usr/include/boost/mp11/map.hpp \
+  /usr/include/boost/mp11/set.hpp \
+  /usr/include/boost/mp11/tuple.hpp \
+  /usr/include/boost/mp11/utility.hpp \
+  /usr/include/boost/mp11/version.hpp \
   /usr/include/boost/mpl/and.hpp \
   /usr/include/boost/mpl/apply_wrap.hpp \
   /usr/include/boost/mpl/aux_/adl_barrier.hpp \
@@ -1964,6 +2047,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/boost/mpl/times.hpp \
   /usr/include/boost/mpl/void.hpp \
   /usr/include/boost/mpl/void_fwd.hpp \
+  /usr/include/boost/none.hpp \
+  /usr/include/boost/none_t.hpp \
   /usr/include/boost/numeric/conversion/bounds.hpp \
   /usr/include/boost/numeric/conversion/cast.hpp \
   /usr/include/boost/numeric/conversion/conversion_traits.hpp \
@@ -1985,6 +2070,18 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/boost/numeric/conversion/sign_mixture_enum.hpp \
   /usr/include/boost/numeric/conversion/udt_builtin_mixture_enum.hpp \
   /usr/include/boost/operators.hpp \
+  /usr/include/boost/optional.hpp \
+  /usr/include/boost/optional/bad_optional_access.hpp \
+  /usr/include/boost/optional/detail/optional_aligned_storage.hpp \
+  /usr/include/boost/optional/detail/optional_config.hpp \
+  /usr/include/boost/optional/detail/optional_factory_support.hpp \
+  /usr/include/boost/optional/detail/optional_hash.hpp \
+  /usr/include/boost/optional/detail/optional_reference_spec.hpp \
+  /usr/include/boost/optional/detail/optional_relops.hpp \
+  /usr/include/boost/optional/detail/optional_swap.hpp \
+  /usr/include/boost/optional/detail/optional_trivially_copyable_base.hpp \
+  /usr/include/boost/optional/optional.hpp \
+  /usr/include/boost/optional/optional_fwd.hpp \
   /usr/include/boost/predef.h \
   /usr/include/boost/predef/architecture.h \
   /usr/include/boost/predef/architecture/alpha.h \
@@ -2255,22 +2352,195 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/boost/system/generic_category.hpp \
   /usr/include/boost/system/is_error_code_enum.hpp \
   /usr/include/boost/system/is_error_condition_enum.hpp \
+  /usr/include/boost/system/result.hpp \
   /usr/include/boost/system/system_category.hpp \
   /usr/include/boost/system/system_error.hpp \
   /usr/include/boost/throw_exception.hpp \
   /usr/include/boost/type.hpp \
+  /usr/include/boost/type_traits/add_const.hpp \
+  /usr/include/boost/type_traits/add_lvalue_reference.hpp \
+  /usr/include/boost/type_traits/add_pointer.hpp \
+  /usr/include/boost/type_traits/add_reference.hpp \
+  /usr/include/boost/type_traits/add_rvalue_reference.hpp \
+  /usr/include/boost/type_traits/add_volatile.hpp \
+  /usr/include/boost/type_traits/alignment_of.hpp \
   /usr/include/boost/type_traits/conditional.hpp \
+  /usr/include/boost/type_traits/conjunction.hpp \
+  /usr/include/boost/type_traits/copy_cv.hpp \
+  /usr/include/boost/type_traits/decay.hpp \
+  /usr/include/boost/type_traits/declval.hpp \
   /usr/include/boost/type_traits/detail/config.hpp \
+  /usr/include/boost/type_traits/detail/is_function_cxx_11.hpp \
+  /usr/include/boost/type_traits/detail/is_member_function_pointer_cxx_11.hpp \
+  /usr/include/boost/type_traits/detail/yes_no_type.hpp \
+  /usr/include/boost/type_traits/disjunction.hpp \
+  /usr/include/boost/type_traits/enable_if.hpp \
+  /usr/include/boost/type_traits/has_nothrow_assign.hpp \
+  /usr/include/boost/type_traits/has_nothrow_constructor.hpp \
+  /usr/include/boost/type_traits/has_trivial_move_assign.hpp \
   /usr/include/boost/type_traits/integral_constant.hpp \
   /usr/include/boost/type_traits/intrinsics.hpp \
+  /usr/include/boost/type_traits/is_abstract.hpp \
   /usr/include/boost/type_traits/is_arithmetic.hpp \
+  /usr/include/boost/type_traits/is_array.hpp \
+  /usr/include/boost/type_traits/is_assignable.hpp \
   /usr/include/boost/type_traits/is_base_and_derived.hpp \
   /usr/include/boost/type_traits/is_base_of.hpp \
   /usr/include/boost/type_traits/is_class.hpp \
+  /usr/include/boost/type_traits/is_complete.hpp \
+  /usr/include/boost/type_traits/is_const.hpp \
+  /usr/include/boost/type_traits/is_constructible.hpp \
+  /usr/include/boost/type_traits/is_convertible.hpp \
+  /usr/include/boost/type_traits/is_default_constructible.hpp \
+  /usr/include/boost/type_traits/is_destructible.hpp \
+  /usr/include/boost/type_traits/is_enum.hpp \
   /usr/include/boost/type_traits/is_floating_point.hpp \
+  /usr/include/boost/type_traits/is_function.hpp \
   /usr/include/boost/type_traits/is_integral.hpp \
+  /usr/include/boost/type_traits/is_lvalue_reference.hpp \
+  /usr/include/boost/type_traits/is_member_function_pointer.hpp \
+  /usr/include/boost/type_traits/is_member_pointer.hpp \
+  /usr/include/boost/type_traits/is_nothrow_move_assignable.hpp \
+  /usr/include/boost/type_traits/is_nothrow_move_constructible.hpp \
+  /usr/include/boost/type_traits/is_pod.hpp \
+  /usr/include/boost/type_traits/is_pointer.hpp \
+  /usr/include/boost/type_traits/is_reference.hpp \
+  /usr/include/boost/type_traits/is_rvalue_reference.hpp \
   /usr/include/boost/type_traits/is_same.hpp \
+  /usr/include/boost/type_traits/is_scalar.hpp \
+  /usr/include/boost/type_traits/is_void.hpp \
+  /usr/include/boost/type_traits/is_volatile.hpp \
+  /usr/include/boost/type_traits/remove_bounds.hpp \
+  /usr/include/boost/type_traits/remove_const.hpp \
   /usr/include/boost/type_traits/remove_cv.hpp \
+  /usr/include/boost/type_traits/remove_extent.hpp \
+  /usr/include/boost/type_traits/remove_reference.hpp \
+  /usr/include/boost/type_traits/type_identity.hpp \
+  /usr/include/boost/type_traits/type_with_alignment.hpp \
+  /usr/include/boost/url.hpp \
+  /usr/include/boost/url/authority_view.hpp \
+  /usr/include/boost/url/decode_view.hpp \
+  /usr/include/boost/url/detail/any_params_iter.hpp \
+  /usr/include/boost/url/detail/any_segments_iter.hpp \
+  /usr/include/boost/url/detail/config.hpp \
+  /usr/include/boost/url/detail/encode.hpp \
+  /usr/include/boost/url/detail/except.hpp \
+  /usr/include/boost/url/detail/format_args.hpp \
+  /usr/include/boost/url/detail/impl/format_args.hpp \
+  /usr/include/boost/url/detail/optional_string.hpp \
+  /usr/include/boost/url/detail/params_iter_impl.hpp \
+  /usr/include/boost/url/detail/parts_base.hpp \
+  /usr/include/boost/url/detail/pattern.hpp \
+  /usr/include/boost/url/detail/segments_iter_impl.hpp \
+  /usr/include/boost/url/detail/string_view.hpp \
+  /usr/include/boost/url/detail/url_impl.hpp \
+  /usr/include/boost/url/detail/vformat.hpp \
+  /usr/include/boost/url/encode.hpp \
+  /usr/include/boost/url/encoding_opts.hpp \
+  /usr/include/boost/url/error.hpp \
+  /usr/include/boost/url/error_types.hpp \
+  /usr/include/boost/url/format.hpp \
+  /usr/include/boost/url/grammar.hpp \
+  /usr/include/boost/url/grammar/all_chars.hpp \
+  /usr/include/boost/url/grammar/alnum_chars.hpp \
+  /usr/include/boost/url/grammar/alpha_chars.hpp \
+  /usr/include/boost/url/grammar/charset.hpp \
+  /usr/include/boost/url/grammar/ci_string.hpp \
+  /usr/include/boost/url/grammar/dec_octet_rule.hpp \
+  /usr/include/boost/url/grammar/delim_rule.hpp \
+  /usr/include/boost/url/grammar/detail/charset.hpp \
+  /usr/include/boost/url/grammar/detail/ci_string.hpp \
+  /usr/include/boost/url/grammar/detail/recycled.hpp \
+  /usr/include/boost/url/grammar/detail/tuple.hpp \
+  /usr/include/boost/url/grammar/digit_chars.hpp \
+  /usr/include/boost/url/grammar/error.hpp \
+  /usr/include/boost/url/grammar/hexdig_chars.hpp \
+  /usr/include/boost/url/grammar/impl/error.hpp \
+  /usr/include/boost/url/grammar/impl/not_empty_rule.hpp \
+  /usr/include/boost/url/grammar/impl/optional_rule.hpp \
+  /usr/include/boost/url/grammar/impl/parse.hpp \
+  /usr/include/boost/url/grammar/impl/range_rule.hpp \
+  /usr/include/boost/url/grammar/impl/recycled.hpp \
+  /usr/include/boost/url/grammar/impl/token_rule.hpp \
+  /usr/include/boost/url/grammar/impl/tuple_rule.hpp \
+  /usr/include/boost/url/grammar/impl/unsigned_rule.hpp \
+  /usr/include/boost/url/grammar/impl/variant_rule.hpp \
+  /usr/include/boost/url/grammar/literal_rule.hpp \
+  /usr/include/boost/url/grammar/lut_chars.hpp \
+  /usr/include/boost/url/grammar/not_empty_rule.hpp \
+  /usr/include/boost/url/grammar/optional_rule.hpp \
+  /usr/include/boost/url/grammar/parse.hpp \
+  /usr/include/boost/url/grammar/range_rule.hpp \
+  /usr/include/boost/url/grammar/recycled.hpp \
+  /usr/include/boost/url/grammar/string_token.hpp \
+  /usr/include/boost/url/grammar/string_view_base.hpp \
+  /usr/include/boost/url/grammar/token_rule.hpp \
+  /usr/include/boost/url/grammar/tuple_rule.hpp \
+  /usr/include/boost/url/grammar/type_traits.hpp \
+  /usr/include/boost/url/grammar/unsigned_rule.hpp \
+  /usr/include/boost/url/grammar/variant_rule.hpp \
+  /usr/include/boost/url/grammar/vchars.hpp \
+  /usr/include/boost/url/host_type.hpp \
+  /usr/include/boost/url/ignore_case.hpp \
+  /usr/include/boost/url/impl/decode_view.hpp \
+  /usr/include/boost/url/impl/encode.hpp \
+  /usr/include/boost/url/impl/error.hpp \
+  /usr/include/boost/url/impl/params_base.hpp \
+  /usr/include/boost/url/impl/params_encoded_base.hpp \
+  /usr/include/boost/url/impl/params_encoded_ref.hpp \
+  /usr/include/boost/url/impl/params_ref.hpp \
+  /usr/include/boost/url/impl/segments_base.hpp \
+  /usr/include/boost/url/impl/segments_encoded_base.hpp \
+  /usr/include/boost/url/impl/segments_encoded_ref.hpp \
+  /usr/include/boost/url/impl/segments_ref.hpp \
+  /usr/include/boost/url/ipv4_address.hpp \
+  /usr/include/boost/url/ipv6_address.hpp \
+  /usr/include/boost/url/optional.hpp \
+  /usr/include/boost/url/param.hpp \
+  /usr/include/boost/url/params_base.hpp \
+  /usr/include/boost/url/params_encoded_base.hpp \
+  /usr/include/boost/url/params_encoded_ref.hpp \
+  /usr/include/boost/url/params_encoded_view.hpp \
+  /usr/include/boost/url/params_ref.hpp \
+  /usr/include/boost/url/params_view.hpp \
+  /usr/include/boost/url/parse.hpp \
+  /usr/include/boost/url/parse_path.hpp \
+  /usr/include/boost/url/parse_query.hpp \
+  /usr/include/boost/url/pct_string_view.hpp \
+  /usr/include/boost/url/rfc/absolute_uri_rule.hpp \
+  /usr/include/boost/url/rfc/authority_rule.hpp \
+  /usr/include/boost/url/rfc/gen_delim_chars.hpp \
+  /usr/include/boost/url/rfc/impl/pct_encoded_rule.hpp \
+  /usr/include/boost/url/rfc/ipv4_address_rule.hpp \
+  /usr/include/boost/url/rfc/ipv6_address_rule.hpp \
+  /usr/include/boost/url/rfc/origin_form_rule.hpp \
+  /usr/include/boost/url/rfc/pchars.hpp \
+  /usr/include/boost/url/rfc/pct_encoded_rule.hpp \
+  /usr/include/boost/url/rfc/query_rule.hpp \
+  /usr/include/boost/url/rfc/relative_ref_rule.hpp \
+  /usr/include/boost/url/rfc/reserved_chars.hpp \
+  /usr/include/boost/url/rfc/sub_delim_chars.hpp \
+  /usr/include/boost/url/rfc/unreserved_chars.hpp \
+  /usr/include/boost/url/rfc/uri_reference_rule.hpp \
+  /usr/include/boost/url/rfc/uri_rule.hpp \
+  /usr/include/boost/url/scheme.hpp \
+  /usr/include/boost/url/segments_base.hpp \
+  /usr/include/boost/url/segments_encoded_base.hpp \
+  /usr/include/boost/url/segments_encoded_ref.hpp \
+  /usr/include/boost/url/segments_encoded_view.hpp \
+  /usr/include/boost/url/segments_ref.hpp \
+  /usr/include/boost/url/segments_view.hpp \
+  /usr/include/boost/url/static_url.hpp \
+  /usr/include/boost/url/url.hpp \
+  /usr/include/boost/url/url_base.hpp \
+  /usr/include/boost/url/url_view.hpp \
+  /usr/include/boost/url/url_view_base.hpp \
+  /usr/include/boost/url/urls.hpp \
+  /usr/include/boost/url/variant.hpp \
+  /usr/include/boost/utility/compare_pointees.hpp \
+  /usr/include/boost/utility/detail/result_of_variadic.hpp \
+  /usr/include/boost/utility/result_of.hpp \
+  /usr/include/boost/variant2/variant.hpp \
   /usr/include/boost/version.hpp \
   /usr/include/c++/15/algorithm \
   /usr/include/c++/15/any \
@@ -2294,6 +2564,7 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/c++/15/bits/char_traits.h \
   /usr/include/c++/15/bits/charconv.h \
   /usr/include/c++/15/bits/chrono.h \
+  /usr/include/c++/15/bits/codecvt.h \
   /usr/include/c++/15/bits/concept_check.h \
   /usr/include/c++/15/bits/cpp_type_traits.h \
   /usr/include/c++/15/bits/cxxabi_forced.h \
@@ -2303,6 +2574,7 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/c++/15/bits/exception.h \
   /usr/include/c++/15/bits/exception_defines.h \
   /usr/include/c++/15/bits/exception_ptr.h \
+  /usr/include/c++/15/bits/fstream.tcc \
   /usr/include/c++/15/bits/functexcept.h \
   /usr/include/c++/15/bits/functional_hash.h \
   /usr/include/c++/15/bits/hash_bytes.h \
@@ -2375,6 +2647,7 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/c++/15/cctype \
   /usr/include/c++/15/cerrno \
   /usr/include/c++/15/chrono \
+  /usr/include/c++/15/cinttypes \
   /usr/include/c++/15/climits \
   /usr/include/c++/15/clocale \
   /usr/include/c++/15/cmath \
@@ -2401,6 +2674,7 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/c++/15/ext/numeric_traits.h \
   /usr/include/c++/15/ext/string_conversions.h \
   /usr/include/c++/15/ext/type_traits.h \
+  /usr/include/c++/15/fstream \
   /usr/include/c++/15/functional \
   /usr/include/c++/15/future \
   /usr/include/c++/15/initializer_list \
@@ -2421,6 +2695,7 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/c++/15/ratio \
   /usr/include/c++/15/sstream \
   /usr/include/c++/15/stdexcept \
+  /usr/include/c++/15/stdlib.h \
   /usr/include/c++/15/streambuf \
   /usr/include/c++/15/string \
   /usr/include/c++/15/string_view \
@@ -2451,6 +2726,7 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/fcntl.h \
   /usr/include/features-time64.h \
   /usr/include/features.h \
+  /usr/include/inttypes.h \
   /usr/include/limits.h \
   /usr/include/linux/close_range.h \
   /usr/include/linux/errno.h \
@@ -2470,6 +2746,81 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/netdb.h \
   /usr/include/netinet/in.h \
   /usr/include/netinet/tcp.h \
+  /usr/include/openssl/asn1.h \
+  /usr/include/openssl/asn1err.h \
+  /usr/include/openssl/async.h \
+  /usr/include/openssl/asyncerr.h \
+  /usr/include/openssl/bio.h \
+  /usr/include/openssl/bioerr.h \
+  /usr/include/openssl/bn.h \
+  /usr/include/openssl/bnerr.h \
+  /usr/include/openssl/buffer.h \
+  /usr/include/openssl/buffererr.h \
+  /usr/include/openssl/comp.h \
+  /usr/include/openssl/comperr.h \
+  /usr/include/openssl/conf.h \
+  /usr/include/openssl/conferr.h \
+  /usr/include/openssl/conftypes.h \
+  /usr/include/openssl/core.h \
+  /usr/include/openssl/core_dispatch.h \
+  /usr/include/openssl/crypto.h \
+  /usr/include/openssl/cryptoerr.h \
+  /usr/include/openssl/cryptoerr_legacy.h \
+  /usr/include/openssl/ct.h \
+  /usr/include/openssl/cterr.h \
+  /usr/include/openssl/dh.h \
+  /usr/include/openssl/dherr.h \
+  /usr/include/openssl/dsa.h \
+  /usr/include/openssl/dsaerr.h \
+  /usr/include/openssl/dtls1.h \
+  /usr/include/openssl/e_os2.h \
+  /usr/include/openssl/e_ostime.h \
+  /usr/include/openssl/ec.h \
+  /usr/include/openssl/ecerr.h \
+  /usr/include/openssl/engine.h \
+  /usr/include/openssl/engineerr.h \
+  /usr/include/openssl/err.h \
+  /usr/include/openssl/evp.h \
+  /usr/include/openssl/evperr.h \
+  /usr/include/openssl/hmac.h \
+  /usr/include/openssl/http.h \
+  /usr/include/openssl/indicator.h \
+  /usr/include/openssl/lhash.h \
+  /usr/include/openssl/macros.h \
+  /usr/include/openssl/obj_mac.h \
+  /usr/include/openssl/objects.h \
+  /usr/include/openssl/objectserr.h \
+  /usr/include/openssl/opensslv.h \
+  /usr/include/openssl/params.h \
+  /usr/include/openssl/pem.h \
+  /usr/include/openssl/pemerr.h \
+  /usr/include/openssl/pkcs7.h \
+  /usr/include/openssl/pkcs7err.h \
+  /usr/include/openssl/prov_ssl.h \
+  /usr/include/openssl/quic.h \
+  /usr/include/openssl/rand.h \
+  /usr/include/openssl/randerr.h \
+  /usr/include/openssl/rsa.h \
+  /usr/include/openssl/rsaerr.h \
+  /usr/include/openssl/safestack.h \
+  /usr/include/openssl/sha.h \
+  /usr/include/openssl/srtp.h \
+  /usr/include/openssl/ssl.h \
+  /usr/include/openssl/ssl2.h \
+  /usr/include/openssl/ssl3.h \
+  /usr/include/openssl/sslerr.h \
+  /usr/include/openssl/sslerr_legacy.h \
+  /usr/include/openssl/stack.h \
+  /usr/include/openssl/symhacks.h \
+  /usr/include/openssl/tls1.h \
+  /usr/include/openssl/types.h \
+  /usr/include/openssl/ui.h \
+  /usr/include/openssl/uierr.h \
+  /usr/include/openssl/x509.h \
+  /usr/include/openssl/x509_vfy.h \
+  /usr/include/openssl/x509err.h \
+  /usr/include/openssl/x509v3.h \
+  /usr/include/openssl/x509v3err.h \
   /usr/include/poll.h \
   /usr/include/pthread.h \
   /usr/include/rpc/netdb.h \
@@ -2622,8 +2973,10 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/ctype_base.h \
@@ -2634,6 +2987,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/openssl/configuration.h \
+  /usr/include/x86_64-linux-gnu/openssl/opensslconf.h \
   /usr/include/x86_64-linux-gnu/sys/cdefs.h \
   /usr/include/x86_64-linux-gnu/sys/epoll.h \
   /usr/include/x86_64-linux-gnu/sys/eventfd.h \
@@ -2650,11 +3005,15 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o: /home/neonikku/projects/neolinth/src/
   /usr/include/x86_64-linux-gnu/sys/ucontext.h \
   /usr/include/x86_64-linux-gnu/sys/uio.h \
   /usr/include/x86_64-linux-gnu/sys/un.h \
+  /usr/lib/gcc/x86_64-linux-gnu/15/include/emmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/15/include/mm_malloc.h \
+  /usr/lib/gcc/x86_64-linux-gnu/15/include/mmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stdarg.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/syslimits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/15/include/xmmintrin.h \
   /usr/lib/linux/uapi/x86/asm/bitsperlong.h \
   /usr/lib/linux/uapi/x86/asm/errno.h \
   /usr/lib/linux/uapi/x86/asm/ioctl.h \
@@ -2677,17 +3036,32 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
   /usr/lib/gcc/x86_64-linux-gnu/15/libgcc.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/libgcc_s.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
+  /usr/lib/i386-linux-gnu/libz.so.1 \
+  /usr/lib/i386-linux-gnu/libzstd.so.1 \
+  /usr/lib/x86_64-linux-gnu/libboost_url.so.1.83.0 \
   /usr/lib/x86_64-linux-gnu/libc.so.6 \
   /usr/lib/x86_64-linux-gnu/libc_nonshared.a \
+  /usr/lib/x86_64-linux-gnu/libcrypto.so \
   /usr/lib/x86_64-linux-gnu/libm.so.6 \
   /usr/lib/x86_64-linux-gnu/libmvec.so.1 \
+  /usr/lib/x86_64-linux-gnu/libssl.so \
+  /usr/lib/x86_64-linux-gnu/libz.so.1 \
+  /usr/lib/x86_64-linux-gnu/libzstd.so.1 \
   CMakeFiles/neolinth.dir/src/main.cpp.o \
   CMakeFiles/neolinth.dir/src/runProg.cpp.o
 
 
+/usr/lib/x86_64-linux-gnu/libz.so.1:
+
+/usr/lib/x86_64-linux-gnu/libssl.so:
+
 /usr/lib/x86_64-linux-gnu/libmvec.so.1:
 
 /usr/lib/x86_64-linux-gnu/libc_nonshared.a:
+
+/usr/lib/x86_64-linux-gnu/libboost_url.so.1.83.0:
+
+/usr/lib/i386-linux-gnu/libz.so.1:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
 
@@ -2701,11 +3075,449 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /lib64/ld-linux-x86-64.so.2:
 
+/usr/lib/gcc/x86_64-linux-gnu/15/include/xmmintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/include/emmintrin.h:
+
+/usr/include/x86_64-linux-gnu/openssl/opensslconf.h:
+
+/usr/include/openssl/x509err.h:
+
+/usr/include/openssl/x509_vfy.h:
+
+/usr/include/openssl/x509.h:
+
+/usr/include/openssl/uierr.h:
+
+/usr/include/openssl/ui.h:
+
+/usr/include/openssl/tls1.h:
+
+/usr/include/openssl/sslerr_legacy.h:
+
+/usr/include/openssl/sslerr.h:
+
+/usr/include/openssl/ssl3.h:
+
+/usr/include/openssl/safestack.h:
+
+/usr/include/openssl/rsaerr.h:
+
+/usr/include/openssl/rsa.h:
+
+/usr/include/openssl/rand.h:
+
+/usr/include/openssl/quic.h:
+
+/usr/include/openssl/pkcs7.h:
+
+/usr/include/openssl/pemerr.h:
+
+/usr/include/openssl/params.h:
+
+/usr/include/openssl/opensslv.h:
+
+/usr/include/openssl/macros.h:
+
+/usr/include/openssl/lhash.h:
+
+/usr/include/openssl/indicator.h:
+
+/usr/include/openssl/hmac.h:
+
+/usr/include/openssl/evp.h:
+
+/usr/include/openssl/err.h:
+
+/usr/include/openssl/engineerr.h:
+
+/usr/include/openssl/ecerr.h:
+
+/usr/include/openssl/ec.h:
+
+/usr/include/openssl/e_ostime.h:
+
+/usr/include/openssl/e_os2.h:
+
+/usr/include/openssl/dsa.h:
+
+/usr/include/openssl/dh.h:
+
+/usr/include/openssl/cterr.h:
+
+/usr/include/openssl/ct.h:
+
+/usr/include/openssl/cryptoerr.h:
+
+/usr/include/openssl/conftypes.h:
+
+/usr/include/openssl/comperr.h:
+
+/usr/include/openssl/comp.h:
+
+/usr/include/openssl/buffer.h:
+
+/usr/include/openssl/bn.h:
+
+/usr/include/openssl/bioerr.h:
+
+/usr/include/openssl/asyncerr.h:
+
+/usr/include/openssl/async.h:
+
+/usr/include/openssl/asn1err.h:
+
+/usr/include/openssl/asn1.h:
+
+/usr/include/inttypes.h:
+
 /usr/include/c++/15/thread:
+
+/usr/include/c++/15/bits/codecvt.h:
+
+/usr/include/boost/variant2/variant.hpp:
+
+/usr/include/boost/utility/result_of.hpp:
+
+/usr/include/boost/utility/detail/result_of_variadic.hpp:
+
+/usr/include/boost/utility/compare_pointees.hpp:
+
+/usr/include/boost/url/urls.hpp:
+
+/usr/include/boost/url/url_view_base.hpp:
+
+/usr/include/boost/url/url_base.hpp:
+
+/usr/include/openssl/bnerr.h:
+
+/usr/include/boost/url/url.hpp:
+
+/usr/include/boost/url/static_url.hpp:
+
+/usr/include/boost/url/segments_encoded_view.hpp:
+
+/usr/include/boost/url/segments_encoded_ref.hpp:
+
+/usr/include/boost/url/segments_base.hpp:
+
+/usr/include/boost/url/scheme.hpp:
+
+/usr/include/boost/url/rfc/uri_rule.hpp:
+
+/usr/include/boost/url/rfc/unreserved_chars.hpp:
+
+/usr/include/boost/url/rfc/sub_delim_chars.hpp:
+
+/usr/include/boost/url/rfc/reserved_chars.hpp:
+
+/usr/include/boost/url/rfc/pct_encoded_rule.hpp:
+
+/usr/include/boost/url/rfc/pchars.hpp:
+
+/usr/include/boost/url/rfc/ipv6_address_rule.hpp:
+
+/usr/include/boost/url/rfc/ipv4_address_rule.hpp:
+
+/usr/include/c++/15/cinttypes:
+
+/usr/include/boost/url/rfc/impl/pct_encoded_rule.hpp:
+
+/usr/include/boost/url/rfc/authority_rule.hpp:
+
+/usr/include/boost/url/rfc/absolute_uri_rule.hpp:
+
+/usr/include/boost/url/pct_string_view.hpp:
+
+/usr/include/boost/url/parse_query.hpp:
+
+/usr/include/boost/url/parse_path.hpp:
+
+/usr/include/boost/url/params_view.hpp:
+
+/usr/include/boost/url/params_encoded_base.hpp:
+
+/usr/include/boost/url/param.hpp:
+
+/usr/include/boost/url/impl/segments_ref.hpp:
+
+/usr/include/boost/url/impl/segments_encoded_base.hpp:
+
+/usr/include/boost/url/impl/params_ref.hpp:
+
+/usr/include/boost/url/impl/params_encoded_ref.hpp:
+
+/usr/include/openssl/srtp.h:
+
+/usr/include/boost/url/impl/params_encoded_base.hpp:
+
+/usr/include/boost/url/impl/encode.hpp:
+
+/usr/include/boost/url/ignore_case.hpp:
+
+/usr/include/boost/url/grammar/vchars.hpp:
+
+/usr/include/boost/url/grammar/type_traits.hpp:
+
+/usr/include/boost/url/grammar/tuple_rule.hpp:
+
+/usr/include/boost/url/grammar/token_rule.hpp:
+
+/usr/include/boost/url/grammar/string_view_base.hpp:
+
+/usr/include/boost/url/grammar/recycled.hpp:
+
+/usr/include/boost/url/grammar/unsigned_rule.hpp:
+
+/usr/include/boost/url/grammar/optional_rule.hpp:
+
+/usr/include/boost/url/grammar/lut_chars.hpp:
+
+/usr/include/boost/url/grammar/literal_rule.hpp:
+
+/usr/include/boost/url/grammar/impl/tuple_rule.hpp:
+
+/usr/include/boost/url/grammar/impl/parse.hpp:
+
+/usr/include/boost/url/grammar/impl/optional_rule.hpp:
+
+/usr/include/boost/url/grammar/detail/tuple.hpp:
+
+/usr/include/boost/url/grammar/detail/ci_string.hpp:
+
+/usr/include/boost/url/grammar/detail/charset.hpp:
+
+/usr/include/boost/url/grammar/delim_rule.hpp:
+
+/usr/include/boost/url/grammar/dec_octet_rule.hpp:
+
+/usr/include/boost/url/grammar/ci_string.hpp:
+
+/usr/include/boost/url/grammar/hexdig_chars.hpp:
+
+/usr/include/boost/url/grammar/alnum_chars.hpp:
+
+/usr/include/boost/url/error_types.hpp:
+
+/usr/include/boost/url/grammar/charset.hpp:
+
+/usr/include/boost/url/encoding_opts.hpp:
+
+/usr/include/boost/url/encode.hpp:
+
+/usr/include/boost/url/detail/vformat.hpp:
+
+/usr/include/openssl/http.h:
+
+/usr/include/boost/url/detail/url_impl.hpp:
+
+/usr/include/boost/url/detail/string_view.hpp:
+
+/usr/include/boost/url/detail/pattern.hpp:
+
+/usr/include/boost/url/detail/optional_string.hpp:
+
+/usr/include/boost/url/detail/impl/format_args.hpp:
+
+/usr/include/boost/url/detail/except.hpp:
+
+/usr/include/boost/url/detail/encode.hpp:
+
+/usr/include/boost/url/detail/config.hpp:
+
+/usr/include/boost/url/detail/any_params_iter.hpp:
+
+/usr/include/boost/type_traits/type_with_alignment.hpp:
+
+/usr/include/boost/type_traits/remove_reference.hpp:
+
+/usr/include/boost/url/grammar/range_rule.hpp:
+
+/usr/include/boost/type_traits/remove_bounds.hpp:
+
+/usr/include/boost/type_traits/is_volatile.hpp:
+
+/usr/include/boost/type_traits/is_void.hpp:
+
+/usr/include/boost/type_traits/is_scalar.hpp:
+
+/usr/include/boost/type_traits/is_pod.hpp:
+
+/usr/include/boost/type_traits/is_nothrow_move_constructible.hpp:
+
+/usr/include/boost/type_traits/is_nothrow_move_assignable.hpp:
+
+/usr/include/boost/type_traits/is_member_function_pointer.hpp:
+
+/usr/include/boost/type_traits/is_lvalue_reference.hpp:
+
+/usr/include/boost/type_traits/is_function.hpp:
+
+/usr/include/boost/type_traits/is_default_constructible.hpp:
+
+/usr/include/boost/type_traits/is_array.hpp:
+
+/usr/include/boost/type_traits/has_nothrow_assign.hpp:
+
+/usr/include/boost/type_traits/disjunction.hpp:
+
+/usr/include/boost/type_traits/detail/is_function_cxx_11.hpp:
+
+/usr/include/boost/type_traits/declval.hpp:
+
+/usr/include/boost/type_traits/decay.hpp:
+
+/usr/include/boost/type_traits/copy_cv.hpp:
+
+/usr/include/boost/url/rfc/relative_ref_rule.hpp:
+
+/usr/include/boost/type_traits/conjunction.hpp:
+
+/usr/include/boost/type_traits/alignment_of.hpp:
+
+/usr/include/boost/type_traits/add_reference.hpp:
+
+/usr/include/boost/type_traits/add_pointer.hpp:
+
+/usr/include/openssl/dtls1.h:
+
+/usr/include/boost/type_traits/add_const.hpp:
+
+/usr/include/boost/optional/optional.hpp:
+
+/usr/include/boost/optional/detail/optional_swap.hpp:
+
+/usr/include/boost/optional/detail/optional_reference_spec.hpp:
+
+/usr/include/boost/optional/detail/optional_hash.hpp:
+
+/usr/include/boost/none.hpp:
+
+/usr/include/boost/mp11/set.hpp:
+
+/usr/include/boost/mp11/map.hpp:
+
+/usr/include/boost/mp11/list.hpp:
+
+/usr/include/boost/mp11/integral.hpp:
+
+/usr/include/boost/mp11/integer_sequence.hpp:
+
+/usr/include/boost/mp11/function.hpp:
+
+/usr/include/boost/mp11/detail/mp_with_index.hpp:
+
+/usr/include/boost/mp11/detail/mp_value.hpp:
+
+/usr/include/boost/mp11/detail/mp_plus.hpp:
+
+/usr/include/boost/mp11/detail/mp_min_element.hpp:
+
+/usr/include/boost/mp11/detail/mp_map_find.hpp:
+
+/usr/include/boost/url/rfc/query_rule.hpp:
+
+/usr/include/boost/mp11/detail/mp_list_v.hpp:
+
+/usr/include/openssl/objectserr.h:
+
+/usr/include/boost/mp11/detail/mp_fold.hpp:
+
+/usr/include/boost/mp11/detail/mp_copy_if.hpp:
+
+/usr/include/boost/mp11/detail/config.hpp:
+
+/usr/include/boost/mp11/bind.hpp:
+
+/usr/include/boost/url/rfc/origin_form_rule.hpp:
+
+/usr/include/boost/move/utility_core.hpp:
+
+/usr/include/boost/url/rfc/uri_reference_rule.hpp:
+
+/usr/include/boost/move/traits.hpp:
+
+/usr/include/boost/move/detail/type_traits.hpp:
+
+/usr/include/boost/move/detail/meta_utils_core.hpp:
+
+/usr/include/boost/move/detail/meta_utils.hpp:
+
+/usr/include/boost/move/detail/config_begin.hpp:
+
+/usr/include/boost/move/detail/addressof.hpp:
+
+/usr/include/boost/core/ignore_unused.hpp:
+
+/usr/include/boost/type_traits/remove_extent.hpp:
+
+/usr/include/boost/core/explicit_operator_bool.hpp:
+
+/usr/include/boost/core/detail/is_same.hpp:
+
+/usr/include/boost/mp11/detail/mp_rename.hpp:
+
+/usr/include/boost/core/bit.hpp:
+
+/usr/include/boost/asio/ssl/verify_mode.hpp:
+
+/usr/include/boost/asio/ssl/rfc2818_verification.hpp:
+
+/usr/include/boost/asio/ssl/impl/host_name_verification.ipp:
+
+/usr/include/boost/asio/ssl/impl/error.ipp:
+
+/usr/include/boost/asio/ssl/impl/context.ipp:
+
+/usr/include/boost/asio/ssl/host_name_verification.hpp:
+
+/usr/include/boost/asio/ssl/error.hpp:
+
+/usr/include/boost/type_traits/is_rvalue_reference.hpp:
+
+/usr/include/boost/asio/ssl/detail/stream_core.hpp:
+
+/usr/include/boost/asio/ssl/detail/shutdown_op.hpp:
+
+/usr/include/boost/asio/ssl/detail/read_op.hpp:
+
+/usr/include/boost/optional/detail/optional_config.hpp:
+
+/usr/include/boost/asio/ssl/detail/openssl_types.hpp:
+
+/usr/include/boost/none_t.hpp:
+
+/usr/include/boost/asio/ssl/detail/openssl_init.hpp:
+
+/usr/include/boost/asio/ssl/detail/impl/engine.ipp:
+
+/usr/include/boost/asio/ssl/detail/handshake_op.hpp:
+
+/usr/include/openssl/objects.h:
+
+/usr/include/boost/asio/ssl/detail/engine.hpp:
+
+/usr/include/boost/url/impl/segments_base.hpp:
+
+/usr/include/boost/asio/ssl/detail/buffered_handshake_op.hpp:
+
+/usr/include/boost/asio/ssl/context_base.hpp:
+
+/usr/include/boost/asio/ssl.hpp:
+
+/usr/include/boost/align/detail/not_pointer.hpp:
+
+/usr/include/boost/align/detail/is_alignment.hpp:
+
+/home/neonikku/projects/neolinth/util/https.hpp:
+
+/usr/include/boost/mp11/detail/mp_is_value_list.hpp:
 
 /usr/lib/linux/uapi/x86/asm/sockios.h:
 
 /usr/lib/linux/uapi/x86/asm/posix_types_64.h:
+
+/usr/include/boost/url/parse.hpp:
 
 /usr/lib/linux/uapi/x86/asm/posix_types.h:
 
@@ -2726,6 +3538,10 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 /usr/include/x86_64-linux-gnu/sys/types.h:
 
 /usr/include/x86_64-linux-gnu/sys/ttydefaults.h:
+
+/usr/include/boost/type_traits/type_identity.hpp:
+
+/usr/include/boost/mp11/detail/mp_append.hpp:
 
 /usr/include/x86_64-linux-gnu/sys/socket.h:
 
@@ -2759,13 +3575,19 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/x86_64-linux-gnu/bits/wordsize.h:
 
+/usr/include/openssl/symhacks.h:
+
 /usr/include/x86_64-linux-gnu/bits/wchar.h:
 
 /usr/include/x86_64-linux-gnu/bits/waitstatus.h:
 
+/usr/include/boost/url/grammar/impl/unsigned_rule.hpp:
+
 /usr/include/x86_64-linux-gnu/bits/unistd_ext.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
+
+/usr/include/boost/asio/ssl/stream.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
@@ -2776,6 +3598,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_statx_timestamp.h:
+
+/usr/include/boost/type_traits/has_trivial_move_assign.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_statx.h:
 
@@ -2799,7 +3623,11 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
 
+/usr/include/boost/url/detail/params_iter_impl.hpp:
+
 /usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
+
+/usr/include/boost/asio/ssl/detail/impl/openssl_init.ipp:
 
 /usr/include/x86_64-linux-gnu/bits/types/__sigval_t.h:
 
@@ -2837,6 +3665,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/x86_64-linux-gnu/bits/termios-baud.h:
 
+/usr/include/boost/url/grammar/impl/recycled.hpp:
+
 /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h:
 
 /usr/include/x86_64-linux-gnu/bits/struct_mutex.h:
@@ -2869,6 +3699,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/x86_64-linux-gnu/bits/siginfo-consts-arch.h:
 
+/usr/include/openssl/cryptoerr_legacy.h:
+
 /usr/include/x86_64-linux-gnu/bits/sigcontext.h:
 
 /usr/include/x86_64-linux-gnu/bits/sigaction.h:
@@ -2880,6 +3712,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 /usr/include/x86_64-linux-gnu/bits/posix1_lim.h:
 
 /usr/include/x86_64-linux-gnu/bits/poll.h:
+
+/usr/include/boost/type_traits/is_reference.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/netdb.h:
 
@@ -2895,7 +3729,11 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/x86_64-linux-gnu/bits/locale.h:
 
+/usr/lib/x86_64-linux-gnu/libcrypto.so:
+
 /usr/include/x86_64-linux-gnu/bits/local_lim.h:
+
+/usr/include/boost/url/authority_view.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/setjmp.h:
 
@@ -2923,7 +3761,11 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/string.h:
 
+/usr/include/openssl/pkcs7err.h:
+
 /usr/include/stdlib.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/include/mmintrin.h:
 
 /usr/include/stdint.h:
 
@@ -2955,6 +3797,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/linux/limits.h:
 
+/usr/include/boost/url/grammar.hpp:
+
 /usr/include/linux/falloc.h:
 
 /usr/include/linux/errno.h:
@@ -2976,6 +3820,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 /usr/include/ctype.h:
 
 /usr/include/c++/15/utility:
+
+/usr/include/boost/url/impl/segments_encoded_ref.hpp:
 
 /usr/include/boost/predef/os/irix.h:
 
@@ -3004,6 +3850,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 /usr/include/boost/predef/compiler/edg.h:
 
 /usr/include/boost/date_time/date_duration.hpp:
+
+/usr/include/boost/url/grammar/impl/error.hpp:
 
 /usr/include/boost/date_time/date_defs.hpp:
 
@@ -3037,6 +3885,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/boost/system/detail/config.hpp:
 
+/usr/include/boost/type_traits/has_nothrow_constructor.hpp:
+
 /usr/include/x86_64-linux-gnu/sys/stat.h:
 
 /usr/include/boost/config/pragma_message.hpp:
@@ -3051,6 +3901,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/boost/config/detail/cxx_composite.hpp:
 
+/usr/include/boost/optional.hpp:
+
 /usr/include/boost/asio/recycling_allocator.hpp:
 
 /usr/include/boost/config.hpp:
@@ -3058,6 +3910,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 /usr/include/boost/cerrno.hpp:
 
 /usr/include/c++/15/bits/locale_classes.h:
+
+/usr/include/boost/url/ipv4_address.hpp:
 
 /usr/include/boost/asio/coroutine.hpp:
 
@@ -3068,6 +3922,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 /usr/include/boost/asio/windows/object_handle.hpp:
 
 /usr/include/c++/15/cassert:
+
+/usr/include/c++/15/fstream:
 
 /usr/include/boost/asio/windows/basic_stream_handle.hpp:
 
@@ -3103,6 +3959,8 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/c++/15/istream:
 
+/usr/include/boost/url/ipv6_address.hpp:
+
 /usr/include/boost/asio/traits/set_value_free.hpp:
 
 /usr/include/boost/asio/execution/impl/receiver_invocation_error.ipp:
@@ -3123,9 +3981,13 @@ neolinth: /lib64/ld-linux-x86-64.so.2 \
 
 /usr/include/boost/asio/system_executor.hpp:
 
+/usr/include/boost/type_traits/is_constructible.hpp:
+
 /usr/include/boost/predef/platform/windows_phone.h:
 
 CMakeFiles/neolinth.dir/src/main.cpp.o:
+
+/usr/include/boost/align/detail/align_up.hpp:
 
 /usr/include/boost/date_time/adjust_functors.hpp:
 
@@ -3151,6 +4013,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/preprocessor/list/detail/fold_right.hpp:
 
+/usr/include/boost/optional/detail/optional_factory_support.hpp:
+
 /usr/include/boost/asio/execution/any_executor.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/ioctls.h:
@@ -3165,6 +4029,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/detail/deadline_timer_service.hpp:
 
+/usr/include/c++/15/bits/fstream.tcc:
+
 /usr/include/boost/asio/this_coro.hpp:
 
 /home/neonikku/projects/neolinth/util/resolve.hpp:
@@ -3174,6 +4040,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/date_time/period.hpp:
 
 /usr/include/boost/asio/thread_pool.hpp:
+
+/usr/include/boost/url/params_encoded_view.hpp:
 
 /usr/include/boost/asio/require_concept.hpp:
 
@@ -3299,9 +4167,13 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/ip/impl/address_v4.hpp:
 
+/usr/include/boost/url/grammar/parse.hpp:
+
 /usr/include/boost/preprocessor/repetition/enum_trailing_params.hpp:
 
 /usr/include/boost/smart_ptr/detail/operator_bool.hpp:
+
+/usr/include/boost/mp11/detail/mp_remove_if.hpp:
 
 /usr/include/boost/preprocessor/arithmetic/detail/is_minimum_number.hpp:
 
@@ -3314,6 +4186,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/ip/impl/address.ipp:
 
 /usr/include/boost/static_assert.hpp:
+
+/usr/include/boost/optional/bad_optional_access.hpp:
 
 /usr/include/boost/asio/ip/host_name.hpp:
 
@@ -3344,6 +4218,10 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/associated_executor.hpp:
 
 /usr/include/boost/asio/traits/prefer_member.hpp:
+
+/usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h:
+
+/usr/include/openssl/crypto.h:
 
 /usr/include/boost/predef/language/objc.h:
 
@@ -3391,6 +4269,10 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/system/error_code.hpp:
 
+/usr/lib/gcc/x86_64-linux-gnu/15/include/mm_malloc.h:
+
+/usr/include/boost/move/utility.hpp:
+
 /usr/include/boost/asio/ip/detail/endpoint.hpp:
 
 /usr/include/boost/asio/is_applicable_property.hpp:
@@ -3427,6 +4309,10 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/cxxabi_init_exception.h:
 
+/usr/include/boost/url/grammar/variant_rule.hpp:
+
+/usr/include/boost/type_traits/add_lvalue_reference.hpp:
+
 /usr/include/boost/asio/ip/impl/address_v6.ipp:
 
 /usr/include/boost/assert/source_location.hpp:
@@ -3434,6 +4320,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/detail/resolve_op.hpp:
 
 /usr/include/boost/asio/impl/connect.hpp:
+
+/usr/include/boost/url/format.hpp:
 
 /usr/include/boost/asio/stream_file.hpp:
 
@@ -3448,6 +4336,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/impl/append.hpp:
 
 /usr/include/boost/asio/handler_continuation_hook.hpp:
+
+/usr/include/boost/asio/ssl/detail/io.hpp:
 
 /usr/include/boost/asio/generic/stream_protocol.hpp:
 
@@ -3484,6 +4374,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/mpl/aux_/config/preprocessor.hpp:
 
 /usr/include/c++/15/new:
+
+/usr/include/openssl/buffererr.h:
 
 /usr/include/boost/asio/execution/set_error.hpp:
 
@@ -3523,7 +4415,13 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/ip/v6_only.hpp:
 
+/usr/include/openssl/bio.h:
+
+/usr/include/boost/url/impl/error.hpp:
+
 /usr/include/boost/asio/execution/schedule.hpp:
+
+/usr/include/boost/type_traits/is_enum.hpp:
 
 /usr/include/boost/type_traits/detail/config.hpp:
 
@@ -3536,6 +4434,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/detail/impl/scheduler.ipp:
 
 /usr/include/boost/asio/detail/impl/descriptor_ops.ipp:
+
+/usr/include/openssl/obj_mac.h:
 
 /usr/include/c++/15/bits/exception_ptr.h:
 
@@ -3565,6 +4465,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/date_time/gregorian_calendar.ipp:
 
+/usr/include/boost/asio/ssl/impl/rfc2818_verification.ipp:
+
 /usr/include/boost/mpl/aux_/config/intel.hpp:
 
 /usr/include/boost/system/detail/error_category.hpp:
@@ -3576,6 +4478,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/execution/set_done.hpp:
 
 /usr/include/c++/15/bits/move.h:
+
+/usr/include/boost/system/result.hpp:
 
 /usr/include/boost/asio/detail/concurrency_hint.hpp:
 
@@ -3598,6 +4502,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/system/detail/system_category_message.hpp:
 
 /usr/include/c++/15/bits/ostream.h:
+
+/usr/include/boost/core/detail/string_view.hpp:
 
 /usr/include/boost/asio/detail/buffered_stream_storage.hpp:
 
@@ -3627,6 +4533,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/execution/detail/as_invocable.hpp:
 
+/usr/include/boost/url.hpp:
+
 /usr/include/strings.h:
 
 /usr/include/boost/asio/detail/handler_cont_helpers.hpp:
@@ -3634,6 +4542,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/detail/bind_handler.hpp:
 
 /usr/include/boost/asio/connect_pipe.hpp:
+
+/usr/include/boost/mp11/detail/mp_defer.hpp:
 
 /usr/include/boost/asio/windows/random_access_handle.hpp:
 
@@ -3687,6 +4597,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/config/no_tr1/cmath.hpp:
 
+/usr/include/openssl/core.h:
+
 /usr/include/boost/asio/basic_signal_set.hpp:
 
 /usr/include/c++/15/tr1/poly_laguerre.tcc:
@@ -3695,17 +4607,25 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/use_awaitable.hpp:
 
+/usr/include/openssl/types.h:
+
 /usr/include/boost/mpl/aux_/config/compiler.hpp:
+
+/usr/lib/x86_64-linux-gnu/libzstd.so.1:
 
 /usr/lib/linux/uapi/x86/asm/types.h:
 
 /usr/include/boost/asio/detail/consuming_buffers.hpp:
+
+/usr/include/boost/url/grammar/impl/not_empty_rule.hpp:
 
 /usr/include/boost/predef/architecture.h:
 
 /usr/include/boost/asio/buffered_write_stream_fwd.hpp:
 
 /usr/include/boost/preprocessor/list/detail/limits/fold_right_256.hpp:
+
+/usr/include/boost/url/detail/segments_iter_impl.hpp:
 
 /usr/include/boost/asio/execution/sender.hpp:
 
@@ -3721,6 +4641,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/generic/detail/endpoint.hpp:
 
+/usr/include/openssl/dherr.h:
+
 /usr/include/c++/15/cstdarg:
 
 /usr/include/boost/asio/buffered_write_stream.hpp:
@@ -3732,6 +4654,10 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/detail/epoll_reactor.hpp:
 
 /usr/include/boost/asio/append.hpp:
+
+/usr/include/openssl/randerr.h:
+
+/usr/include/boost/mp11/tuple.hpp:
 
 /usr/include/boost/asio/detail/impl/timer_queue_set.ipp:
 
@@ -3749,11 +4675,15 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/shared_ptr.hpp:
 
+/usr/include/boost/url/segments_encoded_base.hpp:
+
 /usr/include/boost/asio/windows/basic_object_handle.hpp:
 
 /usr/include/boost/asio/impl/redirect_error.hpp:
 
 /usr/include/boost/asio/buffered_stream.hpp:
+
+/usr/include/boost/asio/ssl/context.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h:
 
@@ -3767,6 +4697,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/executor_work_guard.hpp:
 
+/usr/include/boost/type_traits/is_member_pointer.hpp:
+
 /usr/include/boost/asio/associated_immediate_executor.hpp:
 
 /usr/include/boost/mpl/identity.hpp:
@@ -3778,6 +4710,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/traits/require_free.hpp:
 
 /usr/include/boost/predef/library/c/vms.h:
+
+/usr/lib/i386-linux-gnu/libzstd.so.1:
 
 /usr/include/boost/asio/traits/set_error_free.hpp:
 
@@ -3799,7 +4733,11 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/core/detail/sp_thread_sleep.hpp:
 
+/usr/include/boost/asio/ssl/verify_context.hpp:
+
 /usr/include/boost/mpl/aux_/msvc_eti_base.hpp:
+
+/usr/include/boost/core/empty_value.hpp:
 
 /usr/include/c++/15/bits/charconv.h:
 
@@ -3819,6 +4757,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/detail/socket_option.hpp:
 
+/usr/include/boost/url/optional.hpp:
+
 /usr/include/boost/asio/any_io_executor.hpp:
 
 /usr/include/boost/preprocessor/control/detail/limits/while_256.hpp:
@@ -3831,7 +4771,11 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/any_completion_handler.hpp:
 
+/usr/include/boost/type_traits/enable_if.hpp:
+
 /usr/include/boost/asio/detail/eventfd_select_interrupter.hpp:
+
+/usr/include/boost/url/impl/params_base.hpp:
 
 /usr/include/boost/asio/detail/impl/posix_event.ipp:
 
@@ -3871,11 +4815,15 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/detached.hpp:
 
+/usr/include/boost/url/grammar/impl/variant_rule.hpp:
+
 /usr/include/boost/asio/detail/impl/service_registry.ipp:
 
 /usr/include/boost/asio/ip/impl/network_v6.hpp:
 
 /usr/include/boost/mpl/aux_/config/overload_resolution.hpp:
+
+/usr/include/boost/asio/ssl/detail/write_op.hpp:
 
 /usr/include/boost/asio/traits/prefer_free.hpp:
 
@@ -3945,6 +4893,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio.hpp:
 
+/usr/include/boost/url/grammar/all_chars.hpp:
+
 /usr/include/boost/asio/impl/connect_pipe.hpp:
 
 /usr/include/asm-generic/ioctl.h:
@@ -3958,6 +4908,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/detail/blocking_executor_op.hpp:
 
 /usr/include/boost/predef/os/unix.h:
+
+/usr/include/boost/type_traits/is_abstract.hpp:
 
 /usr/include/boost/asio/detail/resolve_endpoint_op.hpp:
 
@@ -3991,6 +4943,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/mpl/aux_/preprocessed/gcc/times.hpp:
 
+/usr/include/boost/mp11/detail/mp_is_list.hpp:
+
 /usr/include/boost/asio/bind_executor.hpp:
 
 /usr/include/boost/asio/basic_datagram_socket.hpp:
@@ -4009,7 +4963,11 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/shared_ptr_atomic.h:
 
+/usr/include/boost/url/grammar/alpha_chars.hpp:
+
 /usr/include/boost/asio/detail/assert.hpp:
+
+/usr/include/boost/type_traits/is_complete.hpp:
 
 /usr/include/c++/15/bits/stl_relops.h:
 
@@ -4030,6 +4988,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/basic_readable_pipe.hpp:
 
 /usr/include/boost/asio/ip/impl/network_v4.ipp:
+
+/usr/include/boost/url/segments_ref.hpp:
 
 /usr/include/boost/asio/detail/variadic_templates.hpp:
 
@@ -4054,6 +5014,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/date_time/gregorian_calendar.hpp:
 
 /usr/include/boost/asio/detail/initiate_post.hpp:
+
+/usr/include/boost/mp11/algorithm.hpp:
 
 /usr/include/boost/asio/buffer.hpp:
 
@@ -4087,6 +5049,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/preprocessor/logical/not.hpp:
 
+/usr/include/x86_64-linux-gnu/c++/15/bits/basic_file.h:
+
 /usr/include/boost/asio/detail/select_interrupter.hpp:
 
 /usr/include/c++/15/bits/hashtable.h:
@@ -4102,6 +5066,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/asio/detail/non_const_lvalue.hpp:
 
 /usr/include/arpa/inet.h:
+
+/usr/include/boost/optional/detail/optional_relops.hpp:
 
 /usr/include/boost/asio/detail/std_fenced_block.hpp:
 
@@ -4119,9 +5085,13 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/detail/impl/posix_mutex.ipp:
 
+/usr/include/openssl/engine.h:
+
 /usr/include/boost/asio/awaitable.hpp:
 
 /usr/include/boost/asio/is_read_buffered.hpp:
+
+/usr/include/boost/type_traits/detail/is_member_function_pointer_cxx_11.hpp:
 
 /usr/include/boost/asio/ip/udp.hpp:
 
@@ -4132,6 +5102,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/predef/compiler/gcc_xml.h:
 
 /usr/include/boost/predef/language/stdcpp.h:
+
+/usr/include/boost/url/grammar/detail/recycled.hpp:
 
 /usr/include/boost/asio/detail/impl/service_registry.hpp:
 
@@ -4197,6 +5169,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/detail/mutex.hpp:
 
+/usr/include/boost/url/error.hpp:
+
 /usr/include/boost/asio/impl/thread_pool.ipp:
 
 /usr/include/boost/asio/traits/set_done_member.hpp:
@@ -4235,6 +5209,10 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/numeric/conversion/detail/udt_builtin_mixture.hpp:
 
+/usr/include/openssl/ssl.h:
+
+/usr/include/boost/url/grammar/not_empty_rule.hpp:
+
 /usr/include/boost/asio/detail/reactive_socket_connect_op.hpp:
 
 /usr/include/boost/asio/is_executor.hpp:
@@ -4251,6 +5229,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 
 /usr/include/boost/asio/detail/reactive_socket_recvmsg_op.hpp:
 
+/usr/include/boost/url/grammar/impl/token_rule.hpp:
+
 /usr/include/boost/asio/ip/address_v6.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
@@ -4262,6 +5242,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/boost/predef/compiler/metaware.h:
 
 /usr/include/boost/config/platform/linux.hpp:
+
+/usr/include/openssl/sha.h:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/gthr-default.h:
 
@@ -4304,6 +5286,8 @@ CMakeFiles/neolinth.dir/src/main.cpp.o:
 /usr/include/x86_64-linux-gnu/bits/socket.h:
 
 /usr/include/boost/predef/hardware/simd/ppc.h:
+
+/usr/include/boost/type_traits/remove_const.hpp:
 
 /usr/include/boost/predef/os/bsd/free.h:
 
@@ -4353,6 +5337,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/lib/x86_64-linux-gnu/libm.so.6:
 
+/usr/include/boost/asio/ssl/impl/context.hpp:
+
 /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h:
 
 /usr/include/boost/asio/execution/detail/as_operation.hpp:
@@ -4399,6 +5385,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/mpl/aux_/lambda_arity_param.hpp:
 
+/usr/include/boost/url/params_base.hpp:
+
 /usr/include/termios.h:
 
 /usr/include/boost/asio/execution/context_as.hpp:
@@ -4407,9 +5395,13 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/asio/execution/operation_state.hpp:
 
+/usr/include/boost/move/detail/workaround.hpp:
+
 /usr/include/boost/predef/compiler/ibm.h:
 
 /usr/include/boost/asio/dispatch.hpp:
+
+/usr/include/openssl/dsaerr.h:
 
 /usr/include/boost/asio/detail/date_time_fwd.hpp:
 
@@ -4451,6 +5443,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/mpl/aux_/arity.hpp:
 
+/usr/include/boost/url/rfc/gen_delim_chars.hpp:
+
 /usr/include/boost/mpl/aux_/comparison_op.hpp:
 
 /usr/include/boost/asio/detail/array.hpp:
@@ -4471,13 +5465,19 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/mpl/aux_/config/integral.hpp:
 
+/usr/include/boost/mp11/version.hpp:
+
 /usr/include/boost/mpl/aux_/config/lambda.hpp:
 
 /usr/include/boost/predef/os/linux.h:
 
+/usr/include/boost/mp11/detail/mp_count.hpp:
+
 /usr/include/boost/date_time/int_adapter.hpp:
 
 /usr/include/boost/type_traits/is_same.hpp:
+
+/usr/include/boost/url/grammar/error.hpp:
 
 /usr/include/boost/mpl/aux_/config/msvc_typename.hpp:
 
@@ -4503,6 +5503,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/mpl/aux_/nested_type_wknd.hpp:
 
+/usr/include/boost/type_traits/is_convertible.hpp:
+
 /usr/include/boost/date_time/date_duration_types.hpp:
 
 /usr/include/boost/mpl/aux_/nttp_decl.hpp:
@@ -4519,6 +5521,10 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/mpl/aux_/preprocessed/gcc/less.hpp:
 
+/usr/include/boost/url/host_type.hpp:
+
+/usr/include/boost/type_traits/is_pointer.hpp:
+
 /usr/include/boost/predef/hardware/simd/x86.h:
 
 /usr/include/boost/asio/ip/address_v6_range.hpp:
@@ -4533,13 +5539,19 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/mpl/aux_/template_arity_fwd.hpp:
 
+/usr/include/boost/url/grammar/impl/range_rule.hpp:
+
 /usr/include/boost/mpl/aux_/type_wrapper.hpp:
 
 /usr/include/boost/preprocessor/list/adt.hpp:
 
 /usr/include/boost/mpl/bool.hpp:
 
+/usr/include/boost/asio/ssl/detail/password_callback.hpp:
+
 /usr/include/boost/mpl/bool_fwd.hpp:
+
+/usr/include/boost/mp11/detail/mp_front.hpp:
 
 /usr/include/boost/mpl/has_xxx.hpp:
 
@@ -4556,6 +5568,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/boost/asio/detail/wait_op.hpp:
 
 /usr/include/boost/mpl/integral_c_tag.hpp:
+
+/usr/include/boost/url/detail/parts_base.hpp:
 
 /usr/include/boost/asio/execution/mapping.hpp:
 
@@ -4593,11 +5607,15 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/numeric/conversion/detail/conversion_traits.hpp:
 
+/usr/include/boost/type_traits/is_const.hpp:
+
 /usr/include/boost/numeric/conversion/detail/converter.hpp:
 
 /usr/include/boost/asio/detail/reactive_socket_send_op.hpp:
 
 /usr/include/boost/numeric/conversion/detail/int_float_mixture.hpp:
+
+/usr/include/boost/mp11/detail/mp_void.hpp:
 
 /usr/include/boost/preprocessor/config/config.hpp:
 
@@ -4641,6 +5659,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/numeric/conversion/sign_mixture_enum.hpp:
 
+/usr/include/boost/optional/optional_fwd.hpp:
+
 /usr/include/boost/numeric/conversion/udt_builtin_mixture_enum.hpp:
 
 /usr/include/boost/predef/compiler/sunpro.h:
@@ -4659,6 +5679,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/predef/architecture/ia64.h:
 
+/usr/include/boost/url/grammar/digit_chars.hpp:
+
 /usr/include/boost/predef/architecture/m68k.h:
 
 /usr/include/boost/predef/platform.h:
@@ -4675,7 +5697,11 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/predef/architecture/pyramid.h:
 
+/usr/include/openssl/stack.h:
+
 /usr/include/boost/predef/architecture/riscv.h:
+
+/usr/include/boost/url/url_view.hpp:
 
 /usr/include/boost/predef/platform/windows_uwp.h:
 
@@ -4701,6 +5727,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/predef/architecture/x86/32.h:
 
+/usr/include/boost/asio/ssl/stream_base.hpp:
+
 /usr/include/boost/predef/architecture/x86/64.h:
 
 /usr/include/boost/preprocessor/arithmetic/limits/inc_256.hpp:
@@ -4721,6 +5749,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/preprocessor/list/reverse.hpp:
 
+/usr/include/boost/type_traits/is_assignable.hpp:
+
 /usr/include/boost/predef/compiler/gcc.h:
 
 /usr/include/boost/type_traits/conditional.hpp:
@@ -4735,9 +5765,13 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/predef/library/c.h:
 
+/usr/include/boost/mp11/detail/mp_list.hpp:
+
 /usr/include/c++/15/array:
 
 /usr/include/c++/15/bits/stl_bvector.h:
+
+/usr/include/openssl/x509v3.h:
 
 /usr/include/boost/predef/compiler/kai.h:
 
@@ -4786,6 +5820,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/x86_64-linux-gnu/sys/uio.h:
 
 /usr/include/boost/predef/detail/_exception.h:
+
+/usr/include/openssl/conf.h:
 
 /usr/include/c++/15/bits/allocator.h:
 
@@ -4839,6 +5875,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/predef/library/std/vacpp.h:
 
+/usr/include/openssl/ssl2.h:
+
 /usr/include/boost/asio/local/stream_protocol.hpp:
 
 /usr/include/c++/15/tr1/ell_integral.tcc:
@@ -4855,9 +5893,15 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/c++/15/ext/numeric_traits.h:
 
+/usr/include/boost/move/core.hpp:
+
 /usr/include/boost/predef/os/amigaos.h:
 
+/usr/include/boost/url/impl/decode_view.hpp:
+
 /usr/include/boost/predef/os/beos.h:
+
+/usr/include/boost/type_traits/add_volatile.hpp:
 
 /usr/include/boost/predef/os/bsd/open.h:
 
@@ -4870,6 +5914,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/boost/predef/os/haiku.h:
 
 /usr/include/boost/predef/os/ios.h:
+
+/usr/include/boost/mp11/utility.hpp:
 
 /usr/include/boost/predef/os/macos.h:
 
@@ -4907,6 +5953,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/preprocessor/repetition/enum_params.hpp:
 
+/usr/include/boost/url/params_ref.hpp:
+
 /usr/include/boost/asio/detail/impl/thread_context.ipp:
 
 /usr/include/boost/predef/platform/windows_system.h:
@@ -4914,6 +5962,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/boost/predef/version.h:
 
 /usr/include/boost/predef/version_number.h:
+
+/usr/include/boost/url/params_encoded_ref.hpp:
 
 /usr/include/boost/preprocessor/arithmetic/dec.hpp:
 
@@ -4927,21 +5977,35 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/c++/15/type_traits:
 
+/usr/include/x86_64-linux-gnu/openssl/configuration.h:
+
 /usr/include/boost/preprocessor/arithmetic/inc.hpp:
+
+/usr/include/boost/url/grammar/string_token.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/eventfd.h:
 
 /usr/include/boost/preprocessor/arithmetic/limits/dec_256.hpp:
 
+/usr/include/openssl/evperr.h:
+
 /usr/include/boost/preprocessor/array/data.hpp:
 
+/usr/include/boost/align/align_up.hpp:
+
 /usr/include/c++/15/bits/basic_string.h:
+
+/usr/include/openssl/pem.h:
 
 /usr/include/boost/preprocessor/array/elem.hpp:
 
 /usr/include/boost/preprocessor/cat.hpp:
 
+/usr/include/boost/type_traits/detail/yes_no_type.hpp:
+
 /usr/include/boost/preprocessor/comparison/equal.hpp:
+
+/usr/include/boost/url/detail/format_args.hpp:
 
 /usr/include/boost/numeric/conversion/detail/is_subranged.hpp:
 
@@ -4956,6 +6020,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/boost/preprocessor/comparison/not_equal.hpp:
 
 /usr/include/boost/preprocessor/control/expr_iif.hpp:
+
+/usr/include/boost/optional/detail/optional_trivially_copyable_base.hpp:
 
 /usr/include/boost/preprocessor/debug/error.hpp:
 
@@ -4998,6 +6064,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/boost/preprocessor/stringize.hpp:
 
 /usr/include/boost/preprocessor/tuple/detail/is_single_return.hpp:
+
+/usr/include/boost/move/detail/config_end.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/byteswap.h:
 
@@ -5095,11 +6163,19 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/boost/system/detail/system_category.hpp:
 
+/usr/include/openssl/conferr.h:
+
 /usr/include/boost/preprocessor/punctuation/comma_if.hpp:
 
 /usr/include/boost/system/detail/system_category_impl.hpp:
 
 /usr/include/boost/system/detail/throws.hpp:
+
+/usr/include/c++/15/stdlib.h:
+
+/usr/include/boost/type_traits/is_destructible.hpp:
+
+/usr/include/boost/type_traits/add_rvalue_reference.hpp:
 
 /usr/include/boost/system/generic_category.hpp:
 
@@ -5130,6 +6206,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/boost/asio/posix/descriptor_base.hpp:
 
 /usr/include/boost/type.hpp:
+
+/usr/include/openssl/x509v3err.h:
 
 /usr/include/boost/predef/library/std/stdcpp3.h:
 
@@ -5165,6 +6243,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/c++/15/bits/atomic_lockfree_defines.h:
 
+/usr/include/boost/url/detail/any_segments_iter.hpp:
+
 /usr/include/c++/15/bits/basic_ios.tcc:
 
 /usr/include/boost/asio/version.hpp:
@@ -5175,6 +6255,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/c++/15/bits/basic_string.tcc:
 
+/usr/include/boost/url/segments_view.hpp:
+
 /usr/include/x86_64-linux-gnu/bits/sched.h:
 
 /usr/include/c++/15/bits/char_traits.h:
@@ -5182,6 +6264,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/c++/15/bits/std_mutex.h:
 
 /usr/include/c++/15/cctype:
+
+/usr/include/boost/url/decode_view.hpp:
 
 /usr/include/c++/15/bits/cxxabi_forced.h:
 
@@ -5191,9 +6275,13 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/c++/15/bits/enable_special_members.h:
 
+/usr/include/boost/asio/ssl/detail/verify_callback.hpp:
+
 /usr/include/boost/asio/detail/scheduler_task.hpp:
 
 /usr/include/c++/15/bits/exception.h:
+
+/usr/include/boost/optional/detail/optional_aligned_storage.hpp:
 
 /usr/include/boost/preprocessor/identity.hpp:
 
@@ -5246,6 +6334,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/x86_64-linux-gnu/bits/types/FILE.h:
 
 /usr/include/c++/15/bits/refwrap.h:
+
+/usr/include/boost/mp11.hpp:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h:
 
@@ -5301,6 +6391,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/c++/15/climits:
 
+/usr/include/openssl/prov_ssl.h:
+
 /usr/include/boost/asio/detail/strand_service.hpp:
 
 /usr/include/c++/15/cerrno:
@@ -5326,6 +6418,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/lib/linux/uapi/x86/asm/ioctls.h:
 
 /usr/include/c++/15/ctime:
+
+/usr/include/boost/url/variant.hpp:
 
 /usr/include/asm-generic/ioctls.h:
 
@@ -5355,6 +6449,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 
 /usr/include/c++/15/memory:
 
+/usr/include/boost/core/swap.hpp:
+
 /usr/include/c++/15/pstl/execution_defs.h:
 
 /usr/include/c++/15/ext/atomicity.h:
@@ -5368,6 +6464,8 @@ CMakeFiles/neolinth.dir/src/runProg.cpp.o:
 /usr/include/boost/system/errc.hpp:
 
 /usr/include/c++/15/string:
+
+/usr/include/openssl/core_dispatch.h:
 
 /usr/include/c++/15/string_view:
 
